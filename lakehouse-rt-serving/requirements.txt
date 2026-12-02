@@ -1,0 +1,5 @@
+# Load test, freshness test, run_sql.py (Python 3.10+; 3.12 recommended)
+databricks-sql-connector[kernel]>=4.9.0   # [kernel] extra = Statement Execution API path required by Lakehouse//RT
+databricks-sdk>=0.142.0                   # OAuth M2M on the Thrift path (baseline warehouse); CLI/SDK for skills
+# Only for gen_data.py when run from your laptop (not needed inside a Databricks notebook):
+# databricks-connect
