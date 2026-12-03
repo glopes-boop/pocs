@@ -1,0 +1,23 @@
+{
+ "pages": 6,
+ "citations": 70,
+ "invalid_citations": 0,
+ "links": 15,
+ "broken_links": 0,
+ "bullets": 70,
+ "uncited_bullets": 0,
+ "number_checked_bullets": 33,
+ "unsupported_number_bullets": 0,
+ "links_dropped": 3,
+ "links_proposed": 18,
+ "source_numbers": 54,
+ "source_numbers_in_page": 45,
+ "index_tokens": 74,
+ "llm_calls": 24,
+ "prompt_tokens": 7194,
+ "completion_tokens": 2180,
+ "uncited_bullet_rate": 0.0,
+ "invalid_citation_rate": 0.0,
+ "number_recall": 0.833,
+ "unsupported_number_rate": 0.0
+}

@@ -1,0 +1,12 @@
+orders_hourly
+orders_daily
+customer_events
+customer_profile
+clickstream_raw
+clickstream_sessions
+inventory_movements
+inventory_snapshot
+payments_ledger
+shipments_feed
+product_catalog
+support_tickets

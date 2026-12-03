@@ -1,0 +1,133 @@
+{
+ "entity_type": "dataset",
+ "as_of": "2026-12-01",
+ "attributes": [
+  {
+   "name": "owner_team",
+   "type": "categorical",
+   "format": "team name without the word 'team', e.g. 'Payments Platform'",
+   "description": "The team that owns the dataset.",
+   "resolver": "vote",
+   "difficulty": "easy",
+   "time_sensitive": false,
+   "keywords": [
+    "owned by",
+    "owner",
+    "team",
+    "on-call"
+   ]
+  },
+  {
+   "name": "refresh_hours",
+   "type": "numeric",
+   "format": "hours (15 minutes = 0.25, daily = 24)",
+   "description": "How often the dataset is refreshed, converted to hours.",
+   "resolver": "vote",
+   "difficulty": "easy",
+   "time_sensitive": false,
+   "keywords": [
+    "refresh",
+    "runs",
+    "every",
+    "daily",
+    "hourly",
+    "times a day",
+    "minutes"
+   ]
+  },
+  {
+   "name": "contains_pii",
+   "type": "boolean",
+   "format": "true or false",
+   "description": "Whether the dataset contains personal data (PII).",
+   "resolver": "vote",
+   "difficulty": "easy",
+   "time_sensitive": false,
+   "keywords": [
+    "personal data",
+    "pii"
+   ]
+  },
+  {
+   "name": "retention_days",
+   "type": "numeric",
+   "format": "days",
+   "description": "Current retention period in days; when several values appear, the newest statement counts.",
+   "resolver": "most_recent",
+   "difficulty": "medium",
+   "time_sensitive": true,
+   "literal": true,
+   "keywords": [
+    "retention",
+    "kept for",
+    "retained",
+    "reduced",
+    "extended"
+   ]
+  },
+  {
+   "name": "schema_version",
+   "type": "categorical",
+   "format": "vMAJOR.MINOR, e.g. v3.2",
+   "description": "The latest released schema version of the dataset.",
+   "resolver": "most_recent",
+   "difficulty": "medium",
+   "time_sensitive": true,
+   "keywords": [
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6",
+    "v7",
+    "schema version",
+    "release"
+   ]
+  },
+  {
+   "name": "upstream_dataset",
+   "type": "categorical",
+   "format": "snake_case dataset name; empty if loaded directly from source systems",
+   "description": "The dataset this dataset reads from.",
+   "resolver": "vote",
+   "difficulty": "medium",
+   "time_sensitive": false,
+   "keywords": [
+    "reads from",
+    "upstream",
+    "input comes from",
+    "source systems"
+   ]
+  },
+  {
+   "name": "slower_than_upstream",
+   "type": "boolean",
+   "format": "true or false; empty if there is no upstream dataset",
+   "description": "True if this dataset's refresh interval in hours is strictly longer than the refresh interval of its upstream dataset.",
+   "resolver": "vote",
+   "difficulty": "hard",
+   "time_sensitive": false,
+   "keywords": [
+    "refresh",
+    "upstream",
+    "reads from"
+   ]
+  },
+  {
+   "name": "deprecation_date",
+   "type": "date",
+   "format": "YYYY-MM-DD; empty if no retirement is announced",
+   "description": "The date the dataset is scheduled to be retired.",
+   "resolver": "most_recent",
+   "difficulty": "hard",
+   "time_sensitive": false,
+   "keywords": [
+    "retire",
+    "retirement",
+    "deprecat",
+    "sunset"
+   ]
+  }
+ ]
+}
