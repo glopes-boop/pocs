@@ -11,6 +11,7 @@ Resumo diário (dias úteis, em pt-BR) de notícias, papers, releases e reposit�
 ## Índice
 
 <!-- INDICE:INICIO -->
+- [2026-12-25](2026/12/2026-12-25.md) — Digest — IA, ML e dados · 25 dez 2026 (sex)
 - [2026-12-24](2026/12/2026-12-24.md) — Digest — IA, ML e dados · 24 dez 2026 (qui)
 - [2026-12-23](2026/12/2026-12-23.md) — Digest — IA, ML e dados · 23 dez 2026 (qua)
 - [2026-12-22](2026/12/2026-12-22.md) — Digest — IA, ML e dados · 22 dez 2026 (ter)
